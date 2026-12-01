@@ -24,9 +24,9 @@ If you're working on C++ systems, low-level software, or cryptographic infrastru
 
 I joined GitHub 6 years ago and since then I have:
 
-- 📝 Pushed 1434 commits
+- 📝 Pushed 1442 commits
 - 🐛 Opened 33 issues
-- 🚀 Submitted 163 pull requests
+- 🚀 Submitted 165 pull requests
 - 🔍 Performed 10 code reviews
 - 🌟 Received 36 stars across 36 personal projects
 - 🔧 Contributed to 8 public repositories
@@ -57,9 +57,9 @@ I joined GitHub 6 years ago and since then I have:
 
 ## Recent Activities
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#47](https://github.com/KaganCanSit/kagancansit.github.io/pull/47) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-2. 💪 Opened PR [#47](https://github.com/KaganCanSit/kagancansit.github.io/pull/47) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-3. 🎉 Merged PR [#46](https://github.com/KaganCanSit/kagancansit.github.io/pull/46) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-4. 💪 Opened PR [#46](https://github.com/KaganCanSit/kagancansit.github.io/pull/46) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+1. 🎉 Merged PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+2. 💪 Opened PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+3. 🎉 Merged PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+4. 💪 Opened PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
 <!--END_SECTION:activity-->
 
