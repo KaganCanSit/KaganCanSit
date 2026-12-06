@@ -20,15 +20,15 @@ Beyond learning, there's something valuable about people with different backgrou
 
 If you're working on C++ systems, low-level software, or cryptographic infrastructure, feel free to reach out for discussion or collaboration.
 
-## What is your background and stats on Github?
+## GitHub Stats
 
 I joined GitHub 6 years ago and since then I have:
 
-- 📝 Pushed 1442 commits
+- 📝 Pushed 1449 commits
 - 🐛 Opened 33 issues
-- 🚀 Submitted 165 pull requests
+- 🚀 Submitted 167 pull requests
 - 🔍 Performed 10 code reviews
-- 🌟 Received 36 stars across 36 personal projects
+- 🌟 Received 37 stars across 36 personal projects
 - 🔧 Contributed to 8 public repositories
 
 ## Technologies & Tools
@@ -37,10 +37,19 @@ I joined GitHub 6 years ago and since then I have:
 |---|---|
 | **Language & Platform** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
 | **Build & Toolchain** | ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white) ![Ninja](https://img.shields.io/badge/Ninja-000000?style=flat-square&logo=ninja&logoColor=white) ![clang-format](https://img.shields.io/badge/clang--format-F34B7D?style=flat-square&logo=llvm&logoColor=white) |
-| **Analysis & Debugging** | ![GDB](https://img.shields.io/badge/GDB-08B135?style=flat-square&logo=gnu&logoColor=white) ![Valgrind](https://img.shields.io/badge/Valgrind-DDB6F2?style=flat-square&logo=v&logoColor=black) ![CppCheck](https://img.shields.io/badge/CppCheck-00008B?style=flat-square&logo=checkmarx&logoColor=white) ![ShellCheck](https://img.shields.io/badge/ShellCheck-4EAA25?style=flat-square&logo=shell&logoColor=white) ![clang-tidy](https://img.shields.io/badge/clang--tidy-F34B7D?style=flat-square&logo=llvm&logoColor=white) ![IWYU](https://img.shields.io/badge/IWYU-555555?style=flat-square&logoColor=white) |
-| **Cryptography** | ![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=flat-square&logo=openssl&logoColor=white) ![GnuTLS](https://img.shields.io/badge/GnuTLS-A42E2B?style=flat-square&logo=gnu&logoColor=white) ![PKCS11](https://img.shields.io/badge/PKCS11-384D54?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQTEwLDEwIDAgMCwwIDIsMTJBMTAsMTAgMCAwLDAgMTIsMjJBMTAsMTAgMCAwLDAgMjIsMTJBMTAsMTAgMCAwLDAgMTIsMk0xOCwxMkEyLDIgMCAwLDEgMjAsMTRBMiwyIDAgMCwxIDE4LDE2QTIsMiAwIDAsMSAxNiwxNFYxMkgxOFoiLz48L3N2Zz4=) ![Botan](https://img.shields.io/badge/Botan_Crypto-3670A0?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQTEwLDEwIDAgMCwwIDIsMTJBMTAsMTAgMCAwLDAgMTIsMjJBMTAsMTAgMCAwLDAgMjIsMTJBMTAsMTAgMCAwLDAgMTIsMk0xMiw5QTMsMyAwIDAsMSAxNSwxMkEzLDMgMCAwLDEgMTIsMTVBMywzIDAgMCwxIDksOSIvPjwvc3ZnPg==) |
-| **Security Standards** | ![PCI](https://img.shields.io/badge/PCI-FF6B6B?style=flat-square&logo=pcisecuritystandards&logoColor=white) ![ISO](https://img.shields.io/badge/ISO19790_Level--3-DC1B52?style=flat-square&logo=iso&logoColor=white) ![CC](https://img.shields.io/badge/Common_Criteria_EAL4+-FF4B4B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQTEwLDEwIDAgMCwwIDIsMTJBMTAsMTAgMCAwLDAgMTIsMjJBMTAsMTAgMCAwLDAgMjIsMTJBMTAsMTAgMCAwLDAgMTIsMk0xMiw1QTMsMyAwIDAsMSAxNSw4QTMsMyAwIDAsMSAxMiwxMUEzLDMgMCAwLDEgOSw4QTMsMyAwIDAsMSAxMiw1WiIvPjwvc3ZnPg==) |
+| **Analysis & Debugging** | ![GDB](https://img.shields.io/badge/GDB-08B135?style=flat-square&logo=gnu&logoColor=white) ![Valgrind](https://img.shields.io/badge/Valgrind-DDB6F2?style=flat-square&logo=v&logoColor=black) ![Sanitizers](https://img.shields.io/badge/Sanitizers_(ASan%2FTSan&UBSan)-555555?style=flat-square) ![CppCheck](https://img.shields.io/badge/CppCheck-00008B?style=flat-square&logo=checkmarx&logoColor=white) ![ShellCheck](https://img.shields.io/badge/ShellCheck-4EAA25?style=flat-square&logo=shell&logoColor=white) ![clang-tidy](https://img.shields.io/badge/clang--tidy-F34B7D?style=flat-square&logo=llvm&logoColor=white) ![IWYU](https://img.shields.io/badge/IWYU-555555?style=flat-square&logoColor=white) |
+| **Cryptography** | ![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=flat-square&logo=openssl&logoColor=white) ![GnuTLS](https://img.shields.io/badge/GnuTLS-A42E2B?style=flat-square&logo=gnu&logoColor=white) ![libsodium](https://img.shields.io/badge/libsodium-555555?style=flat-square) ![PKCS11](https://img.shields.io/badge/PKCS11-384D54?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQTEwLDEwIDAgMCwwIDIsMTJBMTAsMTAgMCAwLDAgMTIsMjJBMTAsMTAgMCAwLDAgMjIsMTJBMTAsMTAgMCAwLDAgMTIsMk0xOCwxMkEyLDIgMCAwLDEgMjAsMTRBMiwyIDAgMCwxIDE4LDE2QTIsMiAwIDAsMSAxNiwxNFYxMkgxOFoiLz48L3N2Zz4=) ![Botan](https://img.shields.io/badge/Botan_Crypto-3670A0?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQTEwLDEwIDAgMCwwIDIsMTJBMTAsMTAgMCAwLDAgMTIsMjJBMTAsMTAgMCAwLDAgMjIsMTJBMTAsMTAgMCAwLDAgMTIsMk0xMiw5QTMsMyAwIDAsMSAxNSwxMkEzLDMgMCAwLDEgMTIsMTVBMywzIDAgMCwxIDksOSIvPjwvc3ZnPg==) |
+| **Certification Experience** | ![PCI](https://img.shields.io/badge/PCI-FF6B6B?style=flat-square&logo=pcisecuritystandards&logoColor=white) ![ISO](https://img.shields.io/badge/ISO19790_Level--3-DC1B52?style=flat-square&logo=iso&logoColor=white) ![CC](https://img.shields.io/badge/Common_Criteria_EAL4+-FF4B4B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiwyQTEwLDEwIDAgMCwwIDIsMTJBMTAsMTAgMCAwLDAgMTIsMjJBMTAsMTAgMCAwLDAgMjIsMTJBMTAsMTAgMCAwLDAgMTIsMk0xMiw1QTMsMyAwIDAsMSAxNSw4QTMsMyAwIDAsMSAxMiwxMUEzLDMgMCAwLDEgOSw4QTMsMyAwIDAsMSAxMiw1WiIvPjwvc3ZnPg==) |
+| **CI/CD** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | **Version Control & Collaboration** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Atlassian](https://img.shields.io/badge/Atlassian_Tools-0052CC?style=flat-square&logo=atlassian&logoColor=white) |
+
+> Contributing to systems certified under PCI, ISO 19790 Level-3 and Common Criteria EAL4+.
+
+## Open Source
+
+Contributing to production C++ projects such as [Botan](https://github.com/randombit/botan/pulls?q=is%3Apr+is%3Amerged+author%3AKaganCanSit), [spdlog](https://github.com/gabime/spdlog/pulls?q=is%3Apr+is%3Amerged+author%3AKaganCanSit), [fmt](https://github.com/fmtlib/fmt/pulls?q=is%3Apr+is%3Amerged+author%3AKaganCanSit) and [pkcs11-tools](https://github.com/Mastercard/pkcs11-tools/pulls?q=is%3Apr+is%3Amerged+author%3AKaganCanSit).
+
+[ → All contributions](https://kagancansit.github.io/#project)
 
 ##  My Last Blog Post
 <table>
@@ -55,11 +64,14 @@ I joined GitHub 6 years ago and since then I have:
   </tr>
 </table>
 
-## Recent Activities
+### Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-2. 💪 Opened PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-3. 🎉 Merged PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-4. 💪 Opened PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+1. 🎉 Merged PR [#63](https://github.com/KaganCanSit/kagancansit.github.io/pull/63) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+2. 💪 Opened PR [#63](https://github.com/KaganCanSit/kagancansit.github.io/pull/63) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+3. 🎉 Merged PR [#60](https://github.com/KaganCanSit/kagancansit.github.io/pull/60) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+4. 💪 Opened PR [#60](https://github.com/KaganCanSit/kagancansit.github.io/pull/60) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+5. 🎉 Merged PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+6. 💪 Opened PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+7. 🎉 Merged PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+8. 💪 Opened PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
 <!--END_SECTION:activity-->
-
