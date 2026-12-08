@@ -24,9 +24,9 @@ If you're working on C++ systems, low-level software, or cryptographic infrastru
 
 I joined GitHub 6 years ago and since then I have:
 
-- 📝 Pushed 1449 commits
+- 📝 Pushed 1451 commits
 - 🐛 Opened 33 issues
-- 🚀 Submitted 167 pull requests
+- 🚀 Submitted 168 pull requests
 - 🔍 Performed 10 code reviews
 - 🌟 Received 37 stars across 36 personal projects
 - 🔧 Contributed to 8 public repositories
@@ -66,12 +66,14 @@ Contributing to production C++ projects such as [Botan](https://github.com/rando
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#63](https://github.com/KaganCanSit/kagancansit.github.io/pull/63) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-2. 💪 Opened PR [#63](https://github.com/KaganCanSit/kagancansit.github.io/pull/63) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-3. 🎉 Merged PR [#60](https://github.com/KaganCanSit/kagancansit.github.io/pull/60) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-4. 💪 Opened PR [#60](https://github.com/KaganCanSit/kagancansit.github.io/pull/60) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-5. 🎉 Merged PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-6. 💪 Opened PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-7. 🎉 Merged PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
-8. 💪 Opened PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+1. 🎉 Merged PR [#64](https://github.com/KaganCanSit/kagancansit.github.io/pull/64) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+2. 💪 Opened PR [#64](https://github.com/KaganCanSit/kagancansit.github.io/pull/64) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+3. 🎉 Merged PR [#63](https://github.com/KaganCanSit/kagancansit.github.io/pull/63) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+4. 💪 Opened PR [#63](https://github.com/KaganCanSit/kagancansit.github.io/pull/63) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+5. 🎉 Merged PR [#60](https://github.com/KaganCanSit/kagancansit.github.io/pull/60) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+6. 💪 Opened PR [#60](https://github.com/KaganCanSit/kagancansit.github.io/pull/60) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+7. 🎉 Merged PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+8. 💪 Opened PR [#59](https://github.com/KaganCanSit/kagancansit.github.io/pull/59) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+9. 🎉 Merged PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
+10. 💪 Opened PR [#58](https://github.com/KaganCanSit/kagancansit.github.io/pull/58) in [KaganCanSit/kagancansit.github.io](https://github.com/KaganCanSit/kagancansit.github.io)
 <!--END_SECTION:activity-->
