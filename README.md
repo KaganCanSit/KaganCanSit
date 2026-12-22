@@ -22,7 +22,7 @@ If you're working on C++ systems, low-level software, or cryptographic infrastru
 
 ## GitHub Stats
 
-I joined GitHub 6 years ago and since then I have:
+I joined GitHub 7 years ago and since then I have:
 
 - 📝 Pushed 1452 commits
 - 🐛 Opened 33 issues
